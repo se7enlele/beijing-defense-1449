@@ -1,0 +1,108 @@
+[
+  {
+    "source_pack": "kenney-tower-defense-kit",
+    "local_path": "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+    "sha256": "fd0ced0fc3f6d12841afcd34ae19bca143822abf3c8b6f40d685adecb1e49f0d",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-tower-defense-kit.txt",
+    "source_url": "https://kenney.nl/assets/tower-defense-kit"
+  },
+  {
+    "source_pack": "kenney-tower-defense-kit",
+    "local_path": "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+    "sha256": "e9a38dc586234aa81ac90037b54b4e8ee12daddc105514a728b1f8071281c9f3",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-tower-defense-kit.txt",
+    "source_url": "https://kenney.nl/assets/tower-defense-kit"
+  },
+  {
+    "source_pack": "kenney-tower-defense-kit",
+    "local_path": "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+    "sha256": "24e3030859d97e6d6c96e68d88f347214fb43bc4b0794c0399fe8703a397d18d",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-tower-defense-kit.txt",
+    "source_url": "https://kenney.nl/assets/tower-defense-kit"
+  },
+  {
+    "source_pack": "kenney-tower-defense-kit",
+    "local_path": "art-source/kenney-tower-defense-kit/wood-structure.png",
+    "sha256": "009335981b136ac3f27225b5289e9da453530e1b877468acea2d68d12ebf01cc",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-tower-defense-kit.txt",
+    "source_url": "https://kenney.nl/assets/tower-defense-kit"
+  },
+  {
+    "source_pack": "kenney-rpg-audio",
+    "local_path": "art-source/kenney-rpg-audio/cloth1.ogg",
+    "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-rpg-audio.txt",
+    "source_url": "https://kenney.nl/assets/rpg-audio"
+  },
+  {
+    "source_pack": "kenney-rpg-audio",
+    "local_path": "art-source/kenney-rpg-audio/knifeSlice.ogg",
+    "sha256": "4cd96dc630bed9840c15f1dd2306da2cc56a4da26a5d3f1a03c5a7265ac5e54f",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-rpg-audio.txt",
+    "source_url": "https://kenney.nl/assets/rpg-audio"
+  },
+  {
+    "source_pack": "kenney-rpg-audio",
+    "local_path": "art-source/kenney-rpg-audio/metalClick.ogg",
+    "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-rpg-audio.txt",
+    "source_url": "https://kenney.nl/assets/rpg-audio"
+  },
+  {
+    "source_pack": "kenney-impact-sounds",
+    "local_path": "art-source/kenney-impact-sounds/impactMetal_heavy_000.ogg",
+    "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-impact-sounds.txt",
+    "source_url": "https://kenney.nl/assets/impact-sounds"
+  },
+  {
+    "source_pack": "kenney-impact-sounds",
+    "local_path": "art-source/kenney-impact-sounds/impactMetal_light_000.ogg",
+    "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-impact-sounds.txt",
+    "source_url": "https://kenney.nl/assets/impact-sounds"
+  },
+  {
+    "source_pack": "kenney-impact-sounds",
+    "local_path": "art-source/kenney-impact-sounds/impactMetal_medium_000.ogg",
+    "sha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-impact-sounds.txt",
+    "source_url": "https://kenney.nl/assets/impact-sounds"
+  },
+  {
+    "source_pack": "kenney-music-jingles",
+    "local_path": "art-source/kenney-music-jingles/jingles_PIZZI00.ogg",
+    "sha256": "b442ade3308a2bbda4b8c572c86f9f1071c7bdbcfb1e6f915d35c605b61bd475",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/kenney-music-jingles.txt",
+    "source_url": "https://kenney.nl/assets/music-jingles"
+  },
+  {
+    "source_pack": "oga-exploration",
+    "local_path": "art-source/oga-music/exploration.mp3",
+    "sha256": "7e412350d4f4a777981285ca36b1c1a30feb7e5e255d7774ce61480e99daa8d9",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/oga-exploration.md",
+    "source_url": "https://opengameart.org/content/medieval-exploration",
+    "author": "RandomMind"
+  },
+  {
+    "source_pack": "oga-battle",
+    "local_path": "art-source/oga-music/battle.ogg",
+    "sha256": "401fa62b9ed9bb2eea5821bdbe245e3eb991a89ecd1509c3742f7b5393b0df1c",
+    "license": "CC0-1.0",
+    "license_file": "docs/licenses/oga-battle.md",
+    "source_url": "https://opengameart.org/content/the-final-battle",
+    "author": "skrjablin"
+  }
+]

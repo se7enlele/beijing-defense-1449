@@ -36,3 +36,5 @@
 .history-recap h3{font-size:14px;margin:0 0 10px}
 .history-recap ul{padding-left:18px;margin:0;font-size:12px;line-height:1.9}
 .history-recap p{font-size:12px;color:#365b36;font-weight:700;margin:12px 0 0}
+
+.skill-control.quiz-ready{min-width:66px}.skill-control.quiz-ready::after{white-space:nowrap;overflow:hidden;font-size:9px}.hero-avatar{background-position:center!important}

@@ -1,0 +1,3 @@
+Project drawing sources and generated static character/roof/obstacle illustrations in tools/build_assets.py are dedicated under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Kenney derivatives retain the separately archived CC0 provenance. The three retained user-provided maps are not relabeled as CC0.
