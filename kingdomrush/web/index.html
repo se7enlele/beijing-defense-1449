@@ -7,15 +7,15 @@
   <meta name="description" content="1449 北京保卫战 · 三关首发版。土木堡之变后瓦剌大军压境，随于谦死守京师。">
   <title>1449 北京保卫战 · 三关首发版</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23203a32' d='M8 8h48v29L32 59 8 37z'/%3E%3Cpath fill='%23e9bf72' d='M20 19h7v9h10v-9h7v27H20z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=three-stage-1">
-  <script src="data.js?v=three-stage-1" defer></script>
-  <script src="sprites.js" defer></script>
-  <script src="sounds.js" defer></script>
-  <script src="engine.js" defer></script>
-  <script src="renderer.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=cc0-static-1">
+  <script src="data.js?v=cc0-static-1" defer></script>
+  <script src="sprites.js?v=cc0-static-1" defer></script>
+  <script src="sounds.js?v=cc0-static-1" defer></script>
+  <script src="engine.js?v=cc0-static-1" defer></script>
+  <script src="renderer.js?v=cc0-static-1" defer></script>
   <script src="audio.js" defer></script>
-  <script src="history_data.js?v=three-stage-1" defer></script>
-  <script src="app.js?v=three-stage-1" defer></script>
+  <script src="history_data.js?v=cc0-static-1" defer></script>
+  <script src="app.js?v=cc0-static-1" defer></script>
 </head>
 <body>
   <svg class="icon-defs" aria-hidden="true"><defs>
@@ -54,10 +54,10 @@
       </section>
       <aside class="command-panel"><div class="panel-heading"><span class="eyebrow">COMMAND POST</span><span class="tiny-shield"><svg><use href="#i-shield"/></svg></span></div><h2 id="inspector-title">构筑你的防线</h2><p class="panel-description" id="inspector-description">选择一处建造点，部署你的第一座防御塔。</p><label class="site-label" for="site-select">建造位置 <span id="site-count">12 处可用</span></label><select id="site-select"><option value="-1">在战场上选择空地</option></select><div id="inspector" class="inspector"></div><div class="field-notes"><span class="notes-mark">✦</span><div><strong>指挥官笔记</strong><p id="strategy-note">京营步兵营拦截敌军，神机营火铳楼点杀，伏兵拒马阵破甲，大将军火炮轰击密集敌群。</p></div></div><button id="range-button" class="range-toggle" aria-pressed="false"><span class="range-dot"></span>显示全部攻击范围<span id="range-state">关</span></button><div class="chapter-progress"><div><span>战役进度</span><strong id="progress-label">0 / 3</strong></div><div class="progress-track"><span id="progress-fill"></span></div><small>首战：京师保卫战 · 德胜门外</small></div></aside>
     </div>
-    <footer><span>Kingdom Rush Frontiers <span class="footer-dot">·</span> 原版素材 / HTML5 重建</span><span><kbd>1</kbd>–<kbd>4</kbd> 建塔 <span class="footer-dot">·</span><kbd>N</kbd> 下一波 <span class="footer-dot">·</span><kbd>P</kbd> 暂停</span></footer>
+    <footer><span>1449 北京保卫战 <span class="footer-dot">·</span> CC0 与原创素材 / 静态人物版</span><span><kbd>1</kbd>–<kbd>4</kbd> 建塔 <span class="footer-dot">·</span><kbd>N</kbd> 下一波 <span class="footer-dot">·</span><kbd>P</kbd> 暂停</span></footer>
   </main>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <dialog id="help-dialog" class="modal"><button class="modal-close" data-close="help-dialog" aria-label="关闭帮助">×</button><span class="eyebrow">HOW TO PLAY</span><h2>守住每一条道路。</h2><p>点击战场空地或选择建造位置，然后建造防御塔。点击已有塔可以升级、出售，三级塔可以选择专精。</p><div class="help-grid"><div><strong>神机营火铳楼</strong><p>明军精锐火器部队，高射速点杀敌军</p></div><div><strong>京营步兵营</strong><p>三名明军步兵拦住瓦剌骑兵，可调集结点</p></div><div><strong>伏兵拒马阵</strong><p>破除重甲敌军防御，还原德胜门伏击战术</p></div><div><strong>大将军火炮</strong><p>范围炮火轰击，专克密集冲锋敌军</p></div></div><p>点击于谦（兵部尚书）或按 H，再点击道路让英雄移动。Q 选择神机齐射，E 选择勤王义军，点击道路施放。Esc 取消选择，N 提前召唤下一波，P 或空格暂停。每关的战果会自动保存。</p><p class="help-note">历史教学版首发三关：德胜门外、西直门外、彰义门决战。冷却中的技能可答题充能，答对奖励 40 金币；通关可查看本关历史速记。沿用原版路径、波次与战斗数值。</p><button class="primary-button" data-close="help-dialog">明白，返回战场</button></dialog>
+  <dialog id="help-dialog" class="modal"><button class="modal-close" data-close="help-dialog" aria-label="关闭帮助">×</button><span class="eyebrow">HOW TO PLAY</span><h2>守住每一条道路。</h2><p>点击战场空地或选择建造位置，然后建造防御塔。点击已有塔可以升级、出售，三级塔可以选择专精。</p><div class="help-grid"><div><strong>神机营火铳楼</strong><p>明军精锐火器部队，高射速点杀敌军</p></div><div><strong>京营步兵营</strong><p>三名明军步兵拦住瓦剌骑兵，可调集结点</p></div><div><strong>伏兵拒马阵</strong><p>破除重甲敌军防御，还原德胜门伏击战术</p></div><div><strong>大将军火炮</strong><p>范围炮火轰击，专克密集冲锋敌军</p></div></div><p>点击于谦（兵部尚书）或按 H，再点击道路让英雄移动。Q 选择神机齐射，E 选择勤王义军，点击道路施放。Esc 取消选择，N 提前召唤下一波，P 或空格暂停。每关的战果会自动保存。</p><p class="help-note">历史教学版首发三关：德胜门外、西直门外、彰义门决战。冷却中的技能可答题充能，答对奖励 40 金币；通关可查看本关历史速记。合理布防、调动援军，完成三关挑战。</p><button class="primary-button" data-close="help-dialog">明白，返回战场</button></dialog>
   <dialog id="campaign-dialog" class="modal campaign-modal"><button class="modal-close" data-close="campaign-dialog" aria-label="关闭战役地图">×</button><span class="eyebrow">CHOOSE YOUR BATTLE</span><h2>德胜门外，守住京师防线。</h2><p>三关首发：德胜门外、西直门外、彰义门决战。重新部署会开始一场新的战斗。</p><div class="difficulty-choice"><label for="difficulty">战斗难度</label><select id="difficulty"><option value="casual">休闲</option><option value="normal" selected>普通</option><option value="veteran">老兵</option></select></div><div id="campaign-grid" class="campaign-grid"></div><p class="coming-soon">更多朝代战役 · 敬请期待</p></dialog>
   <dialog id="pause-dialog" class="modal small-modal"><span class="eyebrow">TAKE A BREATH</span><h2>战场已暂停</h2><p>你的防线正在等待下一道指令。</p><button id="resume-button" class="primary-button">继续战斗 <svg><use href="#i-arrow"/></svg></button><button id="restart-button" class="secondary-button">重新部署本关</button><button class="text-button" data-campaign>查看战役地图</button></dialog>
   <dialog id="result-dialog" class="modal small-modal"><span class="eyebrow" id="result-eyebrow">VICTORY</span><div id="result-stars" class="result-stars">✦ ✦ ✦</div><h2 id="result-title">防线，屹立不倒。</h2><p id="result-description"></p><section id="history-recap" class="history-recap" hidden aria-labelledby="history-recap-title"><h3 id="history-recap-title">本关历史速记</h3><ul id="history-summary"></ul><p id="history-score"></p></section><button id="next-stage-button" class="primary-button">前往下一关 <svg><use href="#i-arrow"/></svg></button><button id="retry-button" class="secondary-button">再次挑战</button><button class="text-button" data-campaign>查看战役地图</button></dialog>

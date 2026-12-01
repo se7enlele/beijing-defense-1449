@@ -7,10 +7,10 @@
   const TYPES={
     archer:{name:'神机营火铳楼',group:'archers',color:'#e5bd62',description:'明军精锐火器部队，高射速点杀敌军',branches:['crossbow','totem']},
     barracks:{name:'京营步兵营',group:'§_-tz§',color:'#df8c70',description:'三名明军步兵拦住瓦剌骑兵，可调集结点',branches:['assassin','templar']},
-    mage:{name:'伏兵拒马阵',group:'mages',color:'#71c9e6',description:'破除重甲敌军防御，还原德胜门伏击战术',branches:['archmage','necromancer']},
+    mage:{name:'伏兵拒马阵',group:'mages',color:'#aaa37a',description:'破除重甲敌军防御，还原德胜门伏击战术',branches:['archmage','necromancer']},
     artillery:{name:'大将军火炮',group:'engineers',color:'#b5c78b',description:'范围炮火轰击，专克密集冲锋敌军',branches:['dwaarp','mech']}
   };
-  const BRANCHES={crossbow:'弩堡',totem:'部落图腾',assassin:'刺客公会',templar:'圣殿骑士',archmage:'大法师塔',necromancer:'死灵法师',dwaarp:'震地钻机',mech:'战斗机甲'};
+  const BRANCHES={crossbow:'神机弩营',totem:'火铳阵楼',assassin:'京营亲军',templar:'勤王卫队',archmage:'铁蒺藜伏阵',necromancer:'拒马连营',dwaarp:'重炮阵',mech:'连珠火炮'};
   function pathFrom(points) {
     const cumulative=[0];
     for(let i=1;i<points.length;i++) cumulative.push(cumulative[i-1]+Math.hypot(points[i][0]-points[i-1][0],points[i][1]-points[i-1][1]));
@@ -262,7 +262,7 @@
           if(e) {
             this.damage(e,p.damage,p.kind==='magic'?'magic':'physical');
             if(p.branch==='totem')e.slow=1.5;
-            this.effect('spark',e.x,e.y-10,{color:p.kind==='magic'?'#74dcff':'#f9dd9f'});
+            this.effect('spark',e.x,e.y-10,{color:p.kind==='magic'?'#b9b49b':'#f9dd9f'});
             if(p.branch==='necromancer'&&e.dead&&this.soldiers.filter(s=>s.owner==='reinforce').length<8)
               this.soldiers.push({id:++this.id,owner:'reinforce',offset:0,x:e.x,y:e.y,tx:e.x,ty:e.y,
                 hp:60,maxHp:60,armor:0,damage:8,cooldown:0,expires:this.time+12,sprite:'SoldierAssassin'});

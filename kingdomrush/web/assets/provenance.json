@@ -1,0 +1,459 @@
+[
+  {
+    "file": "sprites/1556.png",
+    "sha256": "d3256a6dbc9953f3eb13827c576c0f8ee7ea21b155ecfc7e174037a11f3036ec",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerArcherStandar1",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1535.png",
+    "sha256": "d67874e44d2afcf1a17f89c6220b53d6bfe1c6cf913f4196b7bda8e42e9825fb",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerArcherStandar2",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1510.png",
+    "sha256": "5bc54ae856b7712e00ecab3e2822f35c097d4aeba3b8d73c57f5b8d9cd8a38ba",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerArcherStandar3",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/866.png",
+    "sha256": "59332cee103888d52bf22b5d1d2377cd06643ba6da3274fce52d44db84e3b40d",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerMageStandar1",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/854.png",
+    "sha256": "315e458185d7194f5a2c298324c7a33684380be8ec1e8d5a571bc10a98a0ca05",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerMageStandar2",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/841.png",
+    "sha256": "90d7acc164fe88661c18f9dda6a2126321b48b50a26ceba2a50833d982f60650",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerMageStandar3",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1237.png",
+    "sha256": "fbf233fc3f848902690365feb49ef7d0394d9da1d936070c157f936d326f9a8b",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerEngineerStandar1",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1192.png",
+    "sha256": "5d2ffa0fe8ce88ecce98e83dc48e5619ee8c5e4be955feb85ebff185d7a7b858",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerEngineerStandar2",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1145.png",
+    "sha256": "f9d3f4f22b8b628705311bce4e7a9f6f1395cd153654475bbb06f7721dea1add",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerEngineerStandar3",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/784.png",
+    "sha256": "6c83a840ef3ff77dc27c0d9151a6fab27e9c4a053981001093f0c8ac2c5f27fb",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerSoldierStandar1",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/775.png",
+    "sha256": "a3419fe621d40aa206b2b03a359ab69d5a50f296e9937fdad0fa3ae8c3deb32a",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerSoldierStandar2",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/763.png",
+    "sha256": "443242af1e1be3baa265ae85e8ac09f00f68094e7799b81ff00558150f6f103f",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::GTowerSoldierStandar3",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1634.png",
+    "sha256": "2709c7bc11c41e429679c7d8799b8e01da332e96cf30ec3e9c7c9c46ab0bdf72",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::use switch",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1485.png",
+    "sha256": "0213336469124c24ba6f4077b73ce20e29697da190360cf572b91d01d7f07af7",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::include const in",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1088.png",
+    "sha256": "55980fe7506b2ba8cb52333361c999a2f3a8ff7540aadc010c653e125c7c82fd",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::_-e6",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/988.png",
+    "sha256": "c57654121e28c623e2962d273763c62efaf5c203351554c527a882ecfe87b2b4",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::use for throw",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1390.png",
+    "sha256": "4766d2853fa3431358743a0669cf7fccaf46119990386183a3d23fe3ced86e9b",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::case throw",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/1293.png",
+    "sha256": "bd5cdbbbdc15bb1deddf9a3aca3c15be975605fe4deb18126054680c34196066",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::TowerEngineerMech",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/531.png",
+    "sha256": "039bd3baa5abff3e2618c3ea77fae51478918c006e9a058ae8cb7e8ac4926d9f",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::TowerSoldierAssassin",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/518.png",
+    "sha256": "a70eaa9992330dd4ec3c9c9a049369474e8bd699e95545a6533d151b59a1abca",
+    "origin": "CC0 Kenney building/weapon components + new Ming construction drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::TowerSoldierTemplar",
+    "sources": [
+      "art-source/kenney-tower-defense-kit/tower-square-bottom-a.png",
+      "art-source/kenney-tower-defense-kit/weapon-ballista.png",
+      "art-source/kenney-tower-defense-kit/weapon-cannon.png",
+      "art-source/kenney-tower-defense-kit/wood-structure.png"
+    ]
+  },
+  {
+    "file": "sprites/597.png",
+    "sha256": "f99fa8008f2f688b93ceffd304cbf079c56eeb0d0690e6bc98af953be6848fd5",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::TowerHolder",
+    "sources": []
+  },
+  {
+    "file": "sprites/12343.png",
+    "sha256": "7f73d0833bb763eb537e14bcbacfbb16a7901e05652b6d492f2733dd6f3e173b",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::SoldierHeroAlric",
+    "sources": []
+  },
+  {
+    "file": "sprites/7176.png",
+    "sha256": "1bb71499b6c546f5ea2b43caad6fef3b01654083e186e7c6a0784924d24cbe8f",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::SoldierStandarLevel2",
+    "sources": []
+  },
+  {
+    "file": "sprites/7416.png",
+    "sha256": "069ba5f32fa0ab62abbe6effe6d7a151b0b8347af7121f34602e49ec0f238ded",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::SoldierAssassin",
+    "sources": []
+  },
+  {
+    "file": "sprites/10550.png",
+    "sha256": "ce56b46dd0ae6ae7d4c1cf6526ebe6199df7176a9150b97430d4266682e719a0",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::SoldierReinforcementLevel2A",
+    "sources": []
+  },
+  {
+    "file": "sprites/18105.png",
+    "sha256": "a62003c0f4b7885d2ef4b579805ace439e72d7308b69de74083abf4764b8b1b2",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::EnemyBouncer",
+    "sources": []
+  },
+  {
+    "file": "sprites/18216.png",
+    "sha256": "70219a5e2a27cca2b6cebe85a72ced3325acf436a472ed8900ff19525ca9b7ca",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::EnemyDesertRaider",
+    "sources": []
+  },
+  {
+    "file": "sprites/17915.png",
+    "sha256": "b9e18a965ba25081e1365081da894cd2b0d9ae9230be8096c56939da5ac2c145",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::EnemyDesertWolfSmall",
+    "sources": []
+  },
+  {
+    "file": "sprites/17990.png",
+    "sha256": "d41609ec866c253510162909a91567d07726bb3f2ec7b293b24a54e3148cf583",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::EnemyDesertWolf",
+    "sources": []
+  },
+  {
+    "file": "sprites/17546.png",
+    "sha256": "be1fac4898c8badefa8971ca00221285816c80b77240cfabdcd9671526807f5b",
+    "origin": "new project drawing",
+    "license": "CC0-1.0",
+    "source_recipe": "tools/build_assets.py::EnemyImmortal",
+    "sources": []
+  },
+  {
+    "file": "audio/143.m4a",
+    "sha256": "74122a58320f90b9cacf51b91dfb4b9545136fb18ad3947a4f3ef130e97d4d09",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-rpg-audio/metalClick.ogg"
+    ],
+    "filters": "volume=0.7",
+    "sound_id": "Sound_GUIButtonCommon"
+  },
+  {
+    "file": "audio/110.m4a",
+    "sha256": "1aaf5881b7d94c113abed1e789360c52dbf187b7aadf5cd5195b01baac022e09",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-rpg-audio/cloth1.ogg"
+    ],
+    "filters": "volume=1.4",
+    "sound_id": "Sound_Reinforcements1"
+  },
+  {
+    "file": "audio/254.m4a",
+    "sha256": "7dbd1dcdf3cc580fbb444f5cb8113503118cf30dd8c80bdfe56f94a06dc54bd5",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-impact-sounds/impactMetal_heavy_000.ogg"
+    ],
+    "filters": "asetrate=22050,aresample=44100,lowpass=f=1900,volume=1.0",
+    "sound_id": "hero_dragon_fireball_explode"
+  },
+  {
+    "file": "audio/80.m4a",
+    "sha256": "fafa4ff597171c4a4184343290840fc7d930367805c3c84bed83db1a6f3ecd63",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-impact-sounds/impactMetal_medium_000.ogg"
+    ],
+    "filters": "asetrate=33075,aresample=44100,volume=0.9",
+    "sound_id": "Sound_TowerArcherTaunt1"
+  },
+  {
+    "file": "audio/385.m4a",
+    "sha256": "e4912c7f576a7f56b35760803a7ef9adcacd16c7888732eeeda998564937d981",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-rpg-audio/knifeSlice.ogg"
+    ],
+    "filters": "volume=0.9",
+    "sound_id": "archmage_attack"
+  },
+  {
+    "file": "audio/172.m4a",
+    "sha256": "275c79d67030593c378de811cd5d0767157965d1abb0c0c3b79957cb90de366f",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-impact-sounds/impactMetal_light_000.ogg"
+    ],
+    "filters": "volume=0.7",
+    "sound_id": "Sound_ArrowRelease2"
+  },
+  {
+    "file": "audio/212.mp3",
+    "sha256": "d30ad81ebf9cc77d2ee72d4e22b90a8802c693ac9a9a5f744c78a8903b1b4915",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/oga-music/exploration.mp3"
+    ],
+    "filters": "loudnorm=I=-22:TP=-2:LRA=9",
+    "sound_id": "music_Desert_Prep"
+  },
+  {
+    "file": "audio/213.mp3",
+    "sha256": "2272475f565156627a6d6fb4a6940b9213c2b92a763fe712fc06ca70319c384f",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/oga-music/battle.ogg"
+    ],
+    "filters": "loudnorm=I=-22:TP=-2:LRA=9",
+    "sound_id": "music_Desert_Battle"
+  },
+  {
+    "file": "audio/202.mp3",
+    "sha256": "6362dc5ca622e843bf206c08e00d6033760cd1a94424fb929252833fd6dce1f4",
+    "origin": "CC0 audio, reencoded/mixed level for game playback",
+    "license": "CC0-1.0",
+    "sources": [
+      "art-source/kenney-music-jingles/jingles_PIZZI00.ogg"
+    ],
+    "filters": "loudnorm=I=-18:TP=-2:LRA=8",
+    "sound_id": "music_Victory_Theme"
+  },
+  {
+    "file": "images/2347.png",
+    "sha256": "c21e812cfa75c8074933e0d2e4165eb8e64c906bcfaa5cc3ae4f2b8321c56615",
+    "origin": "user-provided newly made battlefield, explicitly retained",
+    "license": "user-provided; not reclassified as CC0"
+  },
+  {
+    "file": "images/2344.png",
+    "sha256": "13816fb8d082a91c25718e7764e7295921750b59038b62b0da68f38bcd4fc41c",
+    "origin": "user-provided newly made battlefield, explicitly retained",
+    "license": "user-provided; not reclassified as CC0"
+  },
+  {
+    "file": "images/2341.png",
+    "sha256": "5a707e8e7cbc8f21e084585d2e0f65a1177e776456dd398cf1877d692cb753d6",
+    "origin": "user-provided newly made battlefield, explicitly retained",
+    "license": "user-provided; not reclassified as CC0"
+  }
+]

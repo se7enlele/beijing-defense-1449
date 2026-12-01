@@ -43,3 +43,8 @@ node --test kingdomrush/tests/*.test.cjs
 ## 发布边界
 
 本次提交仅准备发布源与流水线，停留于 feat/beijing-1449。合并 main 会公开上线，必须等待项目方确认；素材发布范围由项目方另行确认。没有增加开放关卡、第三方服务或公开原画/备份的步骤。
+
+
+## 静态CC0分支（待发布）
+
+feat/replace-assets保留web/assets单一资源源，媒体已替换为CC0/项目绘图，旧副本和反编译材料不再分发。授权见ASSET-PROVENANCE.md；浏览器测试以三关完整战斗流程为准，不再使用旧15关截图报告。仓库改名建议beijing-defense-1449，因影响线上Pages URL，留待发布确认时操作。不得在审阅前合main或触发部署。

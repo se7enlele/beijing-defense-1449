@@ -1,0 +1,246 @@
+{
+  "sprites": {
+    "GTowerArcherStandar1": {
+      "id": 1556,
+      "file": "sprites/1556.png",
+      "width": 71,
+      "height": 50,
+      "frames": 1
+    },
+    "GTowerArcherStandar2": {
+      "id": 1535,
+      "file": "sprites/1535.png",
+      "width": 72,
+      "height": 51,
+      "frames": 1
+    },
+    "GTowerArcherStandar3": {
+      "id": 1510,
+      "file": "sprites/1510.png",
+      "width": 71,
+      "height": 55,
+      "frames": 1
+    },
+    "GTowerMageStandar1": {
+      "id": 866,
+      "file": "sprites/866.png",
+      "width": 59,
+      "height": 54,
+      "frames": 1
+    },
+    "GTowerMageStandar2": {
+      "id": 854,
+      "file": "sprites/854.png",
+      "width": 62,
+      "height": 55,
+      "frames": 1
+    },
+    "GTowerMageStandar3": {
+      "id": 841,
+      "file": "sprites/841.png",
+      "width": 64,
+      "height": 58,
+      "frames": 1
+    },
+    "GTowerEngineerStandar1": {
+      "id": 1237,
+      "file": "sprites/1237.png",
+      "width": 75,
+      "height": 49,
+      "frames": 1
+    },
+    "GTowerEngineerStandar2": {
+      "id": 1192,
+      "file": "sprites/1192.png",
+      "width": 76,
+      "height": 48,
+      "frames": 1
+    },
+    "GTowerEngineerStandar3": {
+      "id": 1145,
+      "file": "sprites/1145.png",
+      "width": 78,
+      "height": 53,
+      "frames": 1
+    },
+    "GTowerSoldierStandar1": {
+      "id": 784,
+      "file": "sprites/784.png",
+      "width": 61,
+      "height": 48,
+      "frames": 1
+    },
+    "GTowerSoldierStandar2": {
+      "id": 775,
+      "file": "sprites/775.png",
+      "width": 63,
+      "height": 52,
+      "frames": 1
+    },
+    "GTowerSoldierStandar3": {
+      "id": 763,
+      "file": "sprites/763.png",
+      "width": 68,
+      "height": 60,
+      "frames": 1
+    },
+    "use switch": {
+      "id": 1634,
+      "file": "sprites/1634.png",
+      "width": 76,
+      "height": 58,
+      "frames": 1
+    },
+    "include const in": {
+      "id": 1485,
+      "file": "sprites/1485.png",
+      "width": 80,
+      "height": 62,
+      "frames": 1
+    },
+    "_-e6": {
+      "id": 1088,
+      "file": "sprites/1088.png",
+      "width": 74,
+      "height": 62,
+      "frames": 1
+    },
+    "use for throw": {
+      "id": 988,
+      "file": "sprites/988.png",
+      "width": 86,
+      "height": 66,
+      "frames": 1
+    },
+    "case throw": {
+      "id": 1390,
+      "file": "sprites/1390.png",
+      "width": 70,
+      "height": 66,
+      "frames": 1
+    },
+    "TowerEngineerMech": {
+      "id": 1293,
+      "file": "sprites/1293.png",
+      "width": 78,
+      "height": 44,
+      "frames": 1
+    },
+    "TowerSoldierAssassin": {
+      "id": 531,
+      "file": "sprites/531.png",
+      "width": 74,
+      "height": 57,
+      "frames": 1
+    },
+    "TowerSoldierTemplar": {
+      "id": 518,
+      "file": "sprites/518.png",
+      "width": 82,
+      "height": 63,
+      "frames": 1
+    },
+    "TowerHolder": {
+      "id": 597,
+      "file": "sprites/597.png",
+      "width": 73,
+      "height": 40,
+      "frames": 1
+    },
+    "SoldierHeroAlric": {
+      "id": 12343,
+      "file": "sprites/12343.png",
+      "width": 27,
+      "height": 29,
+      "frames": 12
+    },
+    "SoldierStandarLevel2": {
+      "id": 7176,
+      "file": "sprites/7176.png",
+      "width": 30,
+      "height": 22,
+      "frames": 12
+    },
+    "SoldierAssassin": {
+      "id": 7416,
+      "file": "sprites/7416.png",
+      "width": 23,
+      "height": 23,
+      "frames": 12
+    },
+    "SoldierReinforcementLevel2A": {
+      "id": 10550,
+      "file": "sprites/10550.png",
+      "width": 27,
+      "height": 21,
+      "frames": 12
+    },
+    "EnemyBouncer": {
+      "id": 18105,
+      "file": "sprites/18105.png",
+      "width": 16,
+      "height": 24,
+      "frames": 12
+    },
+    "EnemyDesertRaider": {
+      "id": 18216,
+      "file": "sprites/18216.png",
+      "width": 19,
+      "height": 24,
+      "frames": 12
+    },
+    "EnemyDesertWolfSmall": {
+      "id": 17915,
+      "file": "sprites/17915.png",
+      "width": 23,
+      "height": 19,
+      "frames": 12
+    },
+    "EnemyDesertWolf": {
+      "id": 17990,
+      "file": "sprites/17990.png",
+      "width": 30,
+      "height": 25,
+      "frames": 12
+    },
+    "EnemyImmortal": {
+      "id": 17546,
+      "file": "sprites/17546.png",
+      "width": 29,
+      "height": 31,
+      "frames": 12
+    }
+  },
+  "towerNames": {
+    "archer": [
+      "GTowerArcherStandar1",
+      "GTowerArcherStandar2",
+      "GTowerArcherStandar3"
+    ],
+    "mage": [
+      "GTowerMageStandar1",
+      "GTowerMageStandar2",
+      "GTowerMageStandar3"
+    ],
+    "artillery": [
+      "GTowerEngineerStandar1",
+      "GTowerEngineerStandar2",
+      "GTowerEngineerStandar3"
+    ],
+    "barracks": [
+      "GTowerSoldierStandar1",
+      "GTowerSoldierStandar2",
+      "GTowerSoldierStandar3"
+    ]
+  },
+  "branchIds": {
+    "crossbow": 1634,
+    "totem": 1485,
+    "archmage": 1088,
+    "necromancer": 988,
+    "dwaarp": 1390,
+    "mech": 1293,
+    "assassin": 531,
+    "templar": 518
+  }
+}
