@@ -1,0 +1,45 @@
+# 三关首发版部署说明
+
+## 正式资源与构建
+
+- 发布范围：1449 北京保卫战 · 三关首发版；`RELEASE_STAGE_COUNT=3`，历史内容索引为 0、1、2。
+- 唯一发布源：`kingdomrush/web/`，其 `assets/` 是 Git 跟踪的实体目录，不是指向 `../assets` 的软链接。
+- `kingdomrush/assets/` 仅留作原始副本，不参与本地网页资源或 CI 构建；不要复制它覆盖 `web/assets/`。
+- 三张正式 PNG（2347、2344、2341）均为 800×600。不要重新生成 data.js，覆盖其中历史改名与带版本的地图引用。
+- `.bak` 保留在本地；`.gitignore` 排除资源备份，构建通过 rsync 再次排除所有 `*.bak`。
+- 不需要 npm 安装或前端打包。Pages 产物根目录为 `_site`，包含 `index.html`、运行脚本及真实 `assets/`。
+
+## 工作流
+
+`.github/workflows/deploy-pages.yml` 保持 push main / workflow_dispatch 触发条件及原权限。
+
+1. Checkout；Node 22 运行 `node --test kingdomrush/tests/*.test.cjs`。
+2. 配置 Pages；确认 `web/assets` 是目录且不是软链接。
+3. `rsync -a --exclude='*.bak' kingdomrush/web/ _site/`，创建 `_site/.nojekyll`。
+4. 上传 `_site`，由 GitHub Pages 部署。
+
+2026-12-01 本次核对：origin 为 se7enlele/kingdomrush；仓库 API 返回 `has_pages=false`，Pages API 返回 404。因此该仓库尚未启用 Pages，不能将 Source 已是 GitHub Actions 当成已完成事项。本次没有修改远端配置、推送、合并 main 或触发部署。
+
+待项目方确认上线后，先在仓库 Settings → Pages 启用 GitHub Actions 作为 Source，再通过确认后的 main 合并/推送触发。若设置或权限变化，以届时实际查询为准。
+
+## 本地验收
+
+```powershell
+python kingdomrush/serve.py
+# http://127.0.0.1:18868/
+node --test kingdomrush/tests/*.test.cjs
+```
+
+本次使用已在运行的 serve.py 服务，重新验证：
+- 原有 17 项测试全通过；三张 HTTP 图片均为 800×600，内容哈希与交接发布清单一致。
+- 选关仅 3 关，当前关卡及完成进度分母为 3，隐藏关卡的旧存档不计入当前进度。
+- 建造、升级、出售、英雄移动、两技能道路释放、召唤、暂停/恢复、倍速、静音与手势解锁音频正常。
+- 答题暂停冻结、答对 +40/立即充能/恢复、答错不扣生命/冷却不变/写入错题本、独立技能 15 秒封锁及解除均通过。
+- 波次快讯、三关复盘、第三关终局返回选关、第 4 关 loadLevel 入口拒绝、390px 窄屏无溢出均通过；无页面运行错误。
+- 胜利复盘专项使用受控终局状态触发真实引擎胜利事件，不代表第 2、3 关完整战斗平衡已人工通关。
+
+原 `tests/browser.cjs` 仍含旧 15 关循环，不能把其旧报告当作三关版验收证据。完整交接与本次截图、专项脚本在本机 `E:/kingdomrush-handoff/20261201-three-stage/`，不属于公开发布内容。
+
+## 发布边界
+
+本次提交仅准备发布源与流水线，停留于 feat/beijing-1449。合并 main 会公开上线，必须等待项目方确认；素材发布范围由项目方另行确认。没有增加开放关卡、第三方服务或公开原画/备份的步骤。

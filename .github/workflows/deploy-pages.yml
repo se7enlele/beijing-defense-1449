@@ -25,15 +25,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit tests
+        run: node --test kingdomrush/tests/*.test.cjs
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Build site
         run: |
+          test -d kingdomrush/web/assets
+          test ! -L kingdomrush/web/assets
           mkdir -p _site
-          cp -r kingdomrush/web/* _site/
-          rm -rf _site/assets
-          cp -r kingdomrush/assets _site/assets
+          rsync -a --exclude='*.bak' kingdomrush/web/ _site/
           touch _site/.nojekyll
 
       - name: Upload artifact
