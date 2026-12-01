@@ -147,3 +147,6 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Local battlefield originals are retained on disk, never published.
+/kingdomrush/web/assets/**/*.bak

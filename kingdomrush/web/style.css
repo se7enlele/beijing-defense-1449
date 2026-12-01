@@ -6,3 +6,33 @@
 @media(max-width:700px){main{padding:23px 16px 0}.topbar{height:62px;padding:0 16px}.brand{font-size:13px;gap:8px;letter-spacing:1px}.brand-mark{width:28px;height:33px}.brand-divider,.brand-sub,.edition{display:none}.top-actions{gap:1px}.icon-button{width:36px;height:40px}.page-heading{margin-bottom:22px;align-items:flex-end;gap:8px}.eyebrow{font-size:8px;letter-spacing:1.8px}.page-heading h1{font-size:25px;letter-spacing:0;margin-top:7px}.page-heading p{font-size:10px;letter-spacing:0}.campaign-button{padding:8px 10px;gap:7px;min-height:42px;font-size:10px;margin-bottom:1px}.campaign-button small{display:none}.campaign-button svg{width:15px;height:15px}.game-layout{grid-template-columns:1fr;gap:22px}.battle-hud{height:58px;padding:0 16px}.mission-title>span{display:grid;width:26px;height:29px;font-size:10px}.mission-title small{font-size:8px;margin-bottom:3px}.mission-title strong{font-size:12px}.resources{gap:16px}.resource strong{font-size:16px}.intro-card{padding:19px 22px;max-width:290px}.intro-emblem{width:32px;height:36px;margin-bottom:10px}.intro-emblem svg{width:24px;height:24px}.intro-card h2{font-size:17px;margin:8px -5px}.intro-card p{font-size:10px;margin:8px 0 13px;line-height:1.7}.intro-card .eyebrow{font-size:7px}.intro-card>small{font-size:8px;margin-top:9px}.primary-button{min-height:44px;font-size:11px}.control-dock{min-height:76px;padding:10px 13px;gap:14px}.skill-control>span:nth-child(2){display:block}.hero-control>span:nth-child(2){display:none}.skill-icon{width:38px;height:42px}.hero-avatar{width:37px;height:43px}.skill-control strong{font-size:10px}.skill-control small{font-size:8px}.playback button{width:32px;min-height:42px}.playback{gap:5px}.battle-bottom{margin-top:13px;align-items:center}.battle-bottom>span{font-size:9px}.wave-button{min-height:44px;font-size:10px}.command-panel{min-height:0;padding:22px}.command-panel h2{font-size:20px;margin-top:10px}.panel-description{min-height:0;font-size:11px;margin-bottom:15px}.tower-grid{grid-template-columns:repeat(4,1fr);gap:9px}.tower-card{min-height:118px}.tower-card .tower-art{width:70px;height:65px}.field-notes{margin-top:18px;padding-top:16px}.field-notes p{font-size:11px}.range-toggle{min-height:44px}.chapter-progress{margin-top:20px}.chapter-progress>small{font-size:9px}footer{padding:22px 3px;display:block;font-size:8px;line-height:2.5}footer>span{display:block}.campaign-grid{grid-template-columns:repeat(3,1fr);gap:10px}.modal{padding:29px 22px}.modal h2{font-size:20px}.modal p{font-size:11px}.map-caption{bottom:10px;left:12px;right:12px}.map-caption span:first-child{font-size:8px}.map-caption span:last-child{font-size:7px}.tower-detail>.tower-art{height:90px}.target-hint{font-size:10px;gap:8px;top:8px;padding:5px 5px 5px 10px}.target-hint button{min-height:36px}.small-modal{padding:33px 25px 22px}}
 @media(max-width:390px){.control-dock{gap:10px;padding:10px}.skill-control>span:nth-child(2){display:none}.hero-control>span:nth-child(2){display:block}.playback{margin-left:auto}.resources{gap:10px}.resource strong{font-size:14px}.tower-grid{grid-template-columns:repeat(2,1fr)}.tower-card .tower-art{width:85px}.page-heading h1{font-size:22px}.page-heading p{font-size:9px}.campaign-button{padding:8px}.mission-title strong{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Keep the next-wave action alongside the battlefield controls. */
+.control-dock{flex-wrap:wrap;gap:12px}
+.control-dock .wave-button{flex:0 0 auto;min-width:150px;min-height:52px;padding:12px 18px;font-size:13px;color:#302b1d;background:#f2c66e;border-color:#f9d68e;box-shadow:0 2px 0 #9c742f}
+.control-dock .wave-button:hover:not(:disabled){background:#ffda91;border-color:#ffe6b6}
+.control-dock .wave-button:disabled{opacity:1;background:#455044;border-color:#67715a;color:#c5c9b6;box-shadow:none}
+.control-dock .wave-button:focus-visible{outline-color:#ffe0a0}
+.battle-bottom>span{max-width:100%;line-height:1.7}
+@media(max-width:1100px){.control-dock .wave-button{flex:1 0 100%;width:100%;min-height:48px}}
+
+/* History lessons share the battlefield palette and preserve keyboard access. */
+.skill-control.quiz-ready{padding-bottom:22px}
+.skill-control.quiz-ready::after{content:attr(data-charge);position:absolute;bottom:0;left:0;right:0;border-radius:4px;background:#f2c66e;color:#302b1d;padding:3px 5px;font-size:10px;font-weight:700;text-align:center;white-space:nowrap}
+.quiz-modal{width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto}
+.quiz-modal h2{font-size:21px;line-height:1.6;margin:12px 0}
+.quiz-modal .quiz-context{font-size:11px;color:#6d7b67;margin-bottom:10px}
+.quiz-modal .quiz-reward{font-size:11px;color:#8c6a2d;margin-bottom:18px}
+.quiz-options{display:grid;gap:10px;margin:16px 0}
+.quiz-options button{min-height:48px;padding:12px 15px;border:1px solid #cbd3bf;background:#f6f5ec;border-radius:7px;color:#253a31;text-align:left;line-height:1.5;font-size:13px}
+.quiz-options button:hover:not(:disabled){background:#e9eddf;border-color:#718668}
+.quiz-options button:disabled{opacity:1}
+.quiz-options button.correct{background:#e4efdf;border-color:#5b8754;color:#285c2c}
+.quiz-options button.incorrect{background:#f4e6dc;border-color:#b67c5e;color:#8d493a}
+.quiz-feedback{padding:14px;border-radius:7px;background:#f1e9d8;color:#695330;font-size:12px;line-height:1.9;margin:16px 0}
+.toast{max-width:min(600px,calc(100vw - 32px));white-space:normal;line-height:1.8}
+.toast.success{background:#285637;color:#f5fff0;border:1px solid #83a56b}
+.history-recap{padding:16px;text-align:left;background:#eef0e3;border:1px solid #d4dcc6;border-radius:8px;margin:18px 0}
+.history-recap h3{font-size:14px;margin:0 0 10px}
+.history-recap ul{padding-left:18px;margin:0;font-size:12px;line-height:1.9}
+.history-recap p{font-size:12px;color:#365b36;font-weight:700;margin:12px 0 0}

@@ -5,10 +5,10 @@
   const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
   const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
   const TYPES={
-    archer:{name:'弓箭塔',group:'archers',color:'#e5bd62',description:'快速射击，擅长对付轻甲与飞行敌人。',branches:['crossbow','totem']},
-    barracks:{name:'兵营',group:'§_-tz§',color:'#df8c70',description:'派出三名士兵，在道路上拦截敌人。',branches:['assassin','templar']},
-    mage:{name:'法师塔',group:'mages',color:'#71c9e6',description:'魔法攻击，穿透敌人的物理护甲。',branches:['archmage','necromancer']},
-    artillery:{name:'炮兵塔',group:'engineers',color:'#b5c78b',description:'范围轰炸，适合密集的地面敌人。',branches:['dwaarp','mech']}
+    archer:{name:'神机营火铳楼',group:'archers',color:'#e5bd62',description:'明军精锐火器部队，高射速点杀敌军',branches:['crossbow','totem']},
+    barracks:{name:'京营步兵营',group:'§_-tz§',color:'#df8c70',description:'三名明军步兵拦住瓦剌骑兵，可调集结点',branches:['assassin','templar']},
+    mage:{name:'伏兵拒马阵',group:'mages',color:'#71c9e6',description:'破除重甲敌军防御，还原德胜门伏击战术',branches:['archmage','necromancer']},
+    artillery:{name:'大将军火炮',group:'engineers',color:'#b5c78b',description:'范围炮火轰击，专克密集冲锋敌军',branches:['dwaarp','mech']}
   };
   const BRANCHES={crossbow:'弩堡',totem:'部落图腾',assassin:'刺客公会',templar:'圣殿骑士',archmage:'大法师塔',necromancer:'死灵法师',dwaarp:'震地钻机',mech:'战斗机甲'};
   function pathFrom(points) {

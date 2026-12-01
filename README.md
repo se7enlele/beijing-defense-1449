@@ -14,7 +14,9 @@
 
 1. 打开 GitHub 仓库设置：**Settings** -> **Pages**。
 2. 在 **Build and deployment** > **Source** 下拉菜单中选择 **GitHub Actions**。
-3. 推送代码到 `main` 分支后，GitHub Actions 将自动打包 `web` 与 `assets` 并发布上线。
+3. 推送代码到 `main` 分支后，GitHub Actions 会先运行 17 项单元测试，再从 `kingdomrush/web/` 打包发布（包含正式实体目录 `web/assets/`，排除 `.bak`）。`kingdomrush/assets/` 仅作为原始副本，不参与构建。
+
+当前发布范围为「1449 北京保卫战 · 三关首发版」。资源与部署说明见 [部署说明](docs/DEPLOYMENT.md)。启用 Pages / 合并 main / 手动触发部署须按项目方上线确认执行。
 
 ---
 

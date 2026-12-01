@@ -4,6 +4,7 @@
     const $=id=>document.getElementById(id),canvas=$('battle');
     const renderer=new KRRenderer.Renderer(canvas);
     const saveKey='atb-kingdomrush-frontiers-v1';
+    const RELEASE_STAGE_COUNT=3;
     let save={stars:{},muted:false,difficulty:'normal'};
     try {
       const raw=JSON.parse(localStorage.getItem(saveKey)||'null');
@@ -17,9 +18,12 @@
     let game,selected=-1,mode=null,rallyIndex=-1,speed=1,last=0,accumulator=0,uiTimer=0,toastTimer;
     let autoResume=null,hiddenPause=false,lastInspector='',lastHud='',renderFailures=0;
     const persist=()=>{try{localStorage.setItem(saveKey,JSON.stringify(save));}catch{}};
-    function toast(message) {
-      $('toast').textContent=message;$('toast').classList.add('visible');clearTimeout(toastTimer);
-      toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),2600);
+    let historyCorrect=new Set(),quiz=null,quizBlockedUntil={fire:0,reinforce:0};
+    const historyStage=()=>window.HISTORY_STAGES?.[game.levelIndex];
+    const availableQuestions=()=>historyStage()?.questions?.filter(q=>!historyCorrect.has(q.id))||[];
+    function toast(message,duration=2600,success=false) {
+      $('toast').classList.toggle('success',success);$('toast').textContent=message;$('toast').classList.add('visible');clearTimeout(toastTimer);
+      toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),duration);
     }
     function setMode(value,index=-1) {
       mode=value;rallyIndex=index;renderer.mode=value;
@@ -27,11 +31,14 @@
         $(id).classList.toggle('active',mode===key);$(id).setAttribute('aria-pressed',String(mode===key));
       }
       $('target-hint').hidden=!mode;
-      $('target-hint').firstChild.textContent=mode==='hero'?'点击道路移动英雄 ':mode==='rally'?'在兵营附近的道路设置集结点 ':mode==='fire'?'点击道路施放火雨 ':'点击道路召唤援军 ';
+      $('target-hint').firstChild.textContent=mode==='hero'?'点击道路移动英雄 ':mode==='rally'?'在京营步兵营附近的道路设置集结点 ':mode==='fire'?'点击道路施放神机齐射 ':'点击道路召唤勤王义军 ';
     }
     function onEvent(e) {
       audio.event(e);
-      if(e.type==='wave')audio.setMusic(game.level.biome,true);
+      if(e.type==='wave') {
+        audio.setMusic(game.level.biome,true);
+        toast(historyStage()?.waveNews?.[game.wave-1]||`第 ${game.wave} 波来袭，守住防线！`,4000);
+      }
       if(e.type==='won') {
         save.stars[game.level.id]=Math.max(save.stars[game.level.id]||0,e.stars);persist();showResult(true,e.stars);
       }
@@ -41,13 +48,14 @@
       autoResume=null;for(const d of document.querySelectorAll('dialog[open]'))d.close();
     }
     function loadLevel(index,begin=false) {
-      closeDialogs();game=new KR.Game({levelIndex:index,difficulty:save.difficulty,onEvent});
+      if(!Number.isInteger(index)||index<0||index>=RELEASE_STAGE_COUNT)return false;
+      closeDialogs();quiz=null;historyCorrect=new Set();quizBlockedUntil={fire:0,reinforce:0};game=new KR.Game({levelIndex:index,difficulty:save.difficulty,onEvent});
       selected=-1;renderer.selected=-1;setMode(null);lastInspector='';lastHud='';speed=1;accumulator=0;
       $('speed-button').textContent='1×';$('intro').hidden=begin;
       if(begin){game.start();audio.setMusic(game.level.biome);}
       $('mission-name').textContent=game.level.name;$('mission-number').textContent=String(game.level.id).padStart(2,'0');
-      $('biome-label').textContent={desert:'沙漠战役',jungle:'丛林战役',underground:'地下战役'}[game.level.biome];
-      $('campaign-count').textContent=String(game.level.id).padStart(2,'0')+' / 15';
+      $('biome-label').textContent=game.level.id<=3?'京师保卫战':{desert:'沙漠战役',jungle:'丛林战役',underground:'地下战役'}[game.level.biome];
+      $('campaign-count').textContent=String(game.level.id).padStart(2,'0')+' / '+RELEASE_STAGE_COUNT;
       $('site-select').innerHTML='<option value="-1">在战场上选择空地</option>'+game.holders.map(h=>`<option value="${h.index}">建造点 ${String(h.index+1).padStart(2,'0')}</option>`).join('');
       renderer.assets.get(game.level.map);
       for(const h of game.level.waves.flatMap(w=>w.branches).flatMap(b=>b.spawns)) {
@@ -116,19 +124,70 @@
       $('battle-tip').textContent=game.status==='paused'?'战场已暂停，可以从容规划。':game.status==='won'?'防守成功！你的战果已自动保存。':game.status==='lost'?'重新部署，尝试不同的防御组合。':game.wave===0?'先点击空地建造防御塔，再召唤敌人。':Number.isFinite(game.nextIn)?`下一波 ${Math.ceil(Math.max(0,game.nextIn))} 秒 · 提前迎敌可获得金币。`:'最后一波，守住防线！';
       for(const skill of ['fire','reinforce']) {
         const seconds=Math.ceil(game.cooldowns[skill]);$(`${skill}-cooldown`).textContent=seconds||'';
-        $(`${skill}-label`).textContent=seconds?`${seconds} 秒后就绪`:skill==='fire'?'范围轰击':'支援防线';
-        $(`${skill}-button`).disabled=game.status!=='playing'||seconds>0;
+        $(`${skill}-label`).textContent=seconds?`${seconds} 秒后就绪`:skill==='fire'?'火炮范围轰击':'紧急支援防线';
+        const remaining=Math.ceil(Math.max(0,quizBlockedUntil[skill]-performance.now())/1000);
+        const canQuiz=seconds>0&&availableQuestions().length>0;
+        const button=$(`${skill}-button`);
+        button.disabled=game.status!=='playing'||(seconds>0&&!canQuiz);
+        button.classList.toggle('quiz-ready',game.status==='playing'&&canQuiz&&!remaining);
+        button.dataset.charge=remaining?`${remaining} 秒后可答题`:'⚡答题充能';
+        button.title=seconds?(canQuiz?(remaining?`答题充能 ${remaining} 秒后可用`:'点击答历史题，立即充能'): '技能冷却中，本关暂无可答题目'):(skill==='fire'?'神机齐射 (Q)':'勤王义军 (E)');
       }
-      $('hero-status').textContent=game.hero.hp>0?`英雄 · Lv.${game.hero.level}`:`复活 ${Math.ceil(game.hero.respawn)}s`;
-      const completed=Object.keys(save.stars).length;$('progress-label').textContent=`${completed} / 15`;$('progress-fill').style.width=completed/15*100+'%';
+      $('hero-status').textContent=game.hero.hp>0?`兵部尚书 · Lv.${game.hero.level}`:`复活 ${Math.ceil(game.hero.respawn)}s`;
+      const completed=Object.keys(save.stars).filter(id=>Number(id)>=1&&Number(id)<=RELEASE_STAGE_COUNT).length;$('progress-label').textContent=`${completed} / ${RELEASE_STAGE_COUNT}`;$('progress-fill').style.width=completed/RELEASE_STAGE_COUNT*100+'%';
     }
     function skill(value) {
       if(game.status!=='playing'){toast('开始战斗后可使用技能。');return;}
-      if(game.cooldowns[value]>0){toast('技能还在冷却中。');return;}
+      if(game.cooldowns[value]>0){openQuiz(value);return;}
       audio.unlock();setMode(mode===value?null:value);
     }
+    function openQuiz(skillName) {
+      if(game.status!=='playing'||quiz||document.querySelector('dialog[open]'))return;
+      const remaining=Math.ceil((quizBlockedUntil[skillName]-performance.now())/1000);
+      if(remaining>0){toast(`请在 ${remaining} 秒后再为此技能答题充能。`);return;}
+      const questions=availableQuestions();
+      if(!questions.length){toast('本关暂无可答题目，等待技能冷却即可。');return;}
+      const question=questions[Math.floor(Math.random()*questions.length)];
+      quiz={question,skillName,answered:false};
+      $('quiz-context').textContent=`${historyStage().title} · 为${skillName==='fire'?'神机齐射':'勤王义军'}充能 · 战斗已暂停`;
+      $('quiz-question').textContent=question.q;
+      $('quiz-feedback').hidden=true;$('quiz-feedback').className='quiz-feedback';
+      $('quiz-options').replaceChildren(...question.options.map((option,index)=> {
+        const button=document.createElement('button');button.type='button';button.dataset.answer=index;
+        button.textContent=`${String.fromCharCode(65+index)} · ${option}`;return button;
+      }));
+      openDialog('quiz-dialog');
+    }
+    $('quiz-options').onclick=e=> {
+      const button=e.target.closest('[data-answer]');
+      if(!button||!quiz||quiz.answered||game.status!=='paused')return;
+      quiz.answered=true;
+      const {question,skillName}=quiz,correct=Number(button.dataset.answer)===question.answer;
+      for(const option of $('quiz-options').children) {
+        option.disabled=true;
+        option.classList.toggle('correct',Number(option.dataset.answer)===question.answer);
+      }
+      if(correct) {
+        historyCorrect.add(question.id);game.cooldowns[skillName]=0;game.gold+=40;
+        $('quiz-dialog').close();
+        toast(`回答正确！技能已就绪，金币 +40。${question.explain}`,6000,true);
+      } else {
+        quizBlockedUntil[skillName]=performance.now()+15000;
+        button.classList.add('incorrect');
+        $('quiz-feedback').textContent=`正确答案：${question.options[question.answer]}。${question.explain} 同一技能 15 秒内不可再次答题充能。`;
+        $('quiz-feedback').hidden=false;
+        try {
+          const stored=JSON.parse(localStorage.getItem('kr_history_wrong_book')||'[]');
+          const ids=Array.isArray(stored)?stored.filter(id=>typeof id==='string'):[];
+          localStorage.setItem('kr_history_wrong_book',JSON.stringify([...new Set([...ids,question.id])]));
+        } catch { /* Storage restrictions must not interrupt the battle. */ }
+      }
+      updateUI();
+    };
+    $('quiz-return').onclick=()=>$('quiz-dialog').close();
+    $('quiz-dialog').addEventListener('close',()=>{quiz=null;updateUI();});
     function wave() {
-      audio.unlock();if(game.nextWave()){toast(`第 ${game.wave} 波来袭，守住防线！`);updateUI();}
+      audio.unlock();if(game.nextWave())updateUI();
     }
     function pauseGame() {
       if(game.status==='paused'){resume();return;}
@@ -147,7 +206,7 @@
       const wasExplicitPause=$('pause-dialog').open;
       if(wasExplicitPause)$('pause-dialog').close();
       $('result-dialog').close();$('difficulty').value=save.difficulty;
-      $('campaign-grid').innerHTML=KR_DATA.levels.map(l=>`<button class="stage-card${l.id===game.level.id?' current':''}" data-stage="${l.id-1}" aria-label="第${l.id}关 ${l.name}"><img src="assets/${l.map}" alt="${l.name}战场" loading="lazy"><span>${String(l.id).padStart(2,'0')} · ${l.name}</span><small>${'✦'.repeat(save.stars[l.id]||0)||'等待你的指挥'}</small></button>`).join('');
+      $('campaign-grid').innerHTML=KR_DATA.levels.slice(0,RELEASE_STAGE_COUNT).map(l=>`<button class="stage-card${l.id===game.level.id?' current':''}" data-stage="${l.id-1}" aria-label="第${l.id}关 ${l.name}"><img src="assets/${l.map}" alt="${l.name}战场" loading="lazy"><span>${String(l.id).padStart(2,'0')} · ${l.name}</span><small>${'✦'.repeat(save.stars[l.id]||0)||'等待你的指挥'}</small></button>`).join('');
       for(const img of $('campaign-grid').querySelectorAll('img'))img.onerror=()=>{if(!img.dataset.retried){img.dataset.retried='yes';img.src='../'+img.getAttribute('src');}else img.hidden=true;};
       openDialog('campaign-dialog');
       if(wasExplicitPause)autoResume='campaign-dialog';
@@ -158,7 +217,13 @@
       $('result-stars').textContent=won?'✦'.repeat(stars)+'✧'.repeat(3-stars):'防线失守';$('result-stars').classList.toggle('lost',!won);
       $('result-title').textContent=won?'防线，屹立不倒。':'再来一次，指挥官。';
       $('result-description').textContent=`${game.level.name} · 击败 ${game.kills} 名敌人 · 剩余 ${game.lives} 生命`;
-      $('next-stage-button').hidden=!won;$('next-stage-button').textContent=game.level.id===15?'战役完成 · 查看地图':'前往下一关 →';
+      $('next-stage-button').hidden=!won;$('next-stage-button').textContent=game.level.id===RELEASE_STAGE_COUNT?'三关首发版通关 · 查看地图':'前往下一关 →';
+      const lesson=historyStage();
+      $('history-recap').hidden=!(won&&lesson?.summary?.length);
+      $('history-summary').replaceChildren(...(won?lesson?.summary||[]:[]).map(text=> {
+        const item=document.createElement('li');item.textContent=text;return item;
+      }));
+      $('history-score').textContent=`本局军情急答：答对 ${historyCorrect.size} 题`;
       $('result-dialog').showModal();updateUI();
     }
     function coords(e) {const r=canvas.getBoundingClientRect();return {x:(e.clientX-r.left)*800/r.width,y:(e.clientY-r.top)*600/r.height};}
@@ -196,7 +261,7 @@
     $('cancel-target').onclick=()=>setMode(null);$('wave-button').onclick=wave;$('pause-button').onclick=pauseGame;
     $('resume-button').onclick=resume;$('restart-button').onclick=()=>{audio.suspend(false);loadLevel(game.levelIndex,true);};
     $('retry-button').onclick=()=>{audio.suspend(false);loadLevel(game.levelIndex,true);};
-    $('next-stage-button').onclick=()=>{if(game.levelIndex===14)showCampaign();else loadLevel(game.levelIndex+1,true);};
+    $('next-stage-button').onclick=()=>{if(game.levelIndex>=RELEASE_STAGE_COUNT-1)showCampaign();else loadLevel(game.levelIndex+1,true);};
     $('speed-button').onclick=()=>{speed=speed===1?2:speed===2?3:1;$('speed-button').textContent=speed+'×';};
     $('range-button').onclick=()=>{renderer.showRanges=!renderer.showRanges;$('range-button').setAttribute('aria-pressed',String(renderer.showRanges));$('range-state').textContent=renderer.showRanges?'开':'关';};
     function updateMute(){ $('sound-button').setAttribute('aria-pressed',String(audio.muted));$('sound-button').setAttribute('aria-label',audio.muted?'开启声音':'关闭声音');}
@@ -206,7 +271,7 @@
     document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
     document.querySelectorAll('[data-campaign]').forEach(b=>b.onclick=showCampaign);
     for(const d of document.querySelectorAll('dialog'))d.addEventListener('close',()=> {
-      if(autoResume===d.id){autoResume=null;if(game.status==='paused')game.pause();audio.suspend(false);last=performance.now();}
+      if(autoResume===d.id){autoResume=null;if(game.status==='paused')game.pause();audio.suspend(false);last=performance.now();updateUI();}
     });
     $('pause-dialog').addEventListener('cancel',e=>{e.preventDefault();resume();});
     $('campaign-grid').onclick=e=> {
