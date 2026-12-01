@@ -1,5 +1,21 @@
 # 三关首发版部署说明
 
+## 2026-12-01 CC0版发布更新（优先于下方早期记录）
+
+用户已确认本地素材验收通过，授权整合独立史实修订、将仓库改名为 `se7enlele/beijing-defense-1449` 并合main部署。目标地址：https://se7enlele.github.io/beijing-defense-1449/ 。实际发布状态以Actions和线上验收为准；改名前API已确认Pages启用且 `build_type=workflow`。
+
+唯一发布源仍是 `kingdomrush/web/`。旧 `kingdomrush/assets/` 和反编译材料已从当前树移除，不能再引用下方“留作原始副本”的早期方案。原图和备份在仓库外交接目录，.bak不部署。三张800×600新地图保留，其余媒体来源与哈希见ASSET-PROVENANCE.md和web/assets/provenance.json。旧Git历史未重写。
+
+整合后23项测试（原17项、4项媒体约束、2项历史内容校验）。tests/browser.cjs已改成正常经济和伤害下真实三关6/8/10波实战；旧15关浏览器脚本及受控胜利专项不再代表本次证据。历史审校单独提交，见HISTORY-REVIEW.md。前台三关上限与data.js不变。
+
+线上按交接文档第8节验证。可设置BASE_URL为正式地址重跑tests/browser.cjs，PLAYWRIGHT_MODULE/CHROME_PATH为本机工具路径，OUT_DIR为仓库外证据目录。另验每关题库、奖励/封锁/去重、音频、旧存档、4秒快讯及移动屏幕。
+
+工作流仍为push main/workflow_dispatch → Node22测试 → rsync复制web排除*.bak → 上传github-pages → deploy-pages。改名后更新origin；不上传原画、art-source或交接包到网页目录。
+
+回滚：保留旧static-site.zip作证据及应急包，但旧包含旧媒体，不能当作CC0版公开许可证明。失败时先汇报；经用户指示可git revert -m 1 <本次main合并SHA>并推main触发重部署，注意将恢复旧媒体。不自动回滚、不强推、不重写历史。新的CC0静态包另存仓库外交接目录。
+
+以下为早期三关版准备记录；其中未启用Pages、旧17项测试和待审阅状态均已被上述更新取代。
+
 ## 正式资源与构建
 
 - 发布范围：1449 北京保卫战 · 三关首发版；`RELEASE_STAGE_COUNT=3`，历史内容索引为 0、1、2。

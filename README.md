@@ -19,7 +19,7 @@ H 移动于谦；Q 神机齐射；E 勤王义军；N 下一波；P/空格暂停�
 - [完整来源和许可](docs/ASSET-PROVENANCE.md)
 - [静态图预览](docs/static-sprites-preview.png)
 - [部署说明](docs/DEPLOYMENT.md)
-- 历史内容审校另开分支，不混入本次素材提交。
+- [独立历史审校记录](docs/HISTORY-REVIEW.md)；题库修订与素材替换保留各自独立提交。
 
 核心战斗参数、路径和波数保持不变。底层15关机械数据保留以兼容原有规则测试；前台仍只允许3关。其他关卡的旧提取媒体、原始资源目录及反编译材料已从当前分支树移除。旧Git提交历史仍含原文件，普通删除不代表历史已被抹除。
 
@@ -36,4 +36,4 @@ python tools/build_assets.py
 
 ## 发布边界
 
-本分支待审阅，未合main、未部署。合main将触发Pages。仓库改名会影响现网Pages地址，应与正式发布一起确认；建议仓库名 `beijing-defense-1449`，正式URL以发布时实际配置为准。
+用户已确认本地素材验收并授权改名、合并部署。目标仓库为 `se7enlele/beijing-defense-1449`，正式地址为 https://se7enlele.github.io/beijing-defense-1449/ 。实际发布状态以GitHub Actions和线上验收记录为准。原目录名及内部兼容标识保留，旧Git历史未重写。
