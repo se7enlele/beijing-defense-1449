@@ -36,4 +36,4 @@ python tools/build_assets.py
 
 ## 发布边界
 
-用户已确认本地素材验收并授权改名、合并部署。目标仓库为 `se7enlele/beijing-defense-1449`，正式地址为 https://se7enlele.github.io/beijing-defense-1449/ 。实际发布状态以GitHub Actions和线上验收记录为准。原目录名及内部兼容标识保留，旧Git历史未重写。
+正式地址为 https://1449.wuyong.win/ ，由 Cloudflare Pages 连接 `se7enlele/beijing-defense-1449` 的 main 分支自动测试并发布；备用地址为 https://beijing-defense-1449.pages.dev/ 。旧 GitHub Pages 工作流已停用并删除，配置见部署说明。原目录名及内部兼容标识保留，旧 Git 历史未重写。
