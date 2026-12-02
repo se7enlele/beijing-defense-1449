@@ -6,7 +6,7 @@ const vm=require('node:vm');
 const web=path.join(__dirname,'../web');
 const ctx={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(web,'history_data.js'),'utf8'),ctx);
-test('all eighteen history questions retain unique IDs and resolvable evidence',()=>{
+test('all eighteen history questions retain unique IDs and valid source references',()=>{
   const questions=Object.values(ctx.window.HISTORY_STAGES).flatMap(s=>s.questions);
   assert.equal(questions.length,18);
   assert.equal(new Set(questions.map(q=>q.id)).size,18);

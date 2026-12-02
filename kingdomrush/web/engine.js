@@ -7,7 +7,7 @@
   const TYPES={
     archer:{name:'神机营火铳楼',group:'archers',color:'#e5bd62',description:'明军精锐火器部队，高射速点杀敌军',branches:['crossbow','totem']},
     barracks:{name:'京营步兵营',group:'§_-tz§',color:'#df8c70',description:'三名明军步兵拦住瓦剌骑兵，可调集结点',branches:['assassin','templar']},
-    mage:{name:'伏兵拒马阵',group:'mages',color:'#aaa37a',description:'破除重甲敌军防御，还原德胜门伏击战术',branches:['archmage','necromancer']},
+    mage:{name:'伏兵拒马阵',group:'mages',color:'#aaa37a',description:'破除重甲敌军防御，以德胜门设伏为灵感的游戏营阵',branches:['archmage','necromancer']},
     artillery:{name:'大将军火炮',group:'engineers',color:'#b5c78b',description:'范围炮火轰击，专克密集冲锋敌军',branches:['dwaarp','mech']}
   };
   const BRANCHES={crossbow:'神机弩营',totem:'火铳阵楼',assassin:'京营亲军',templar:'勤王卫队',archmage:'铁蒺藜伏阵',necromancer:'拒马连营',dwaarp:'重炮阵',mech:'连珠火炮'};
